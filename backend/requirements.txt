@@ -1,0 +1,26 @@
+# Core Framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# HTTP & API Communication
+requests==2.31.0
+python-multipart==0.0.19
+
+# Configuration Management
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+
+# Vector Database
+qdrant-client==1.12.1
+
+# PDF Processing
+pypdf==5.1.0
+
+# Optional: For production use
+# aiofiles==23.2.1          # Async file operations
+# python-jose==3.3.0        # JWT authentication
+# passlib==1.7.4            # Password hashing
+# sqlalchemy==2.0.23        # Database ORM (for PostgreSQL integration)
+# psycopg2-binary==2.9.9    # PostgreSQL driver
+# celery==5.3.1             # Async job queue
+# redis==5.0.0              # Caching and job queue backend
